@@ -1,0 +1,40 @@
+# Залежності (папка з локальними бібліотеками)
+node_modules/
+jspm_packages/
+web_modules/
+
+# Логи
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Тимчасові папки, які створюються під час тестів або збірки
+.tmp/
+.temp/
+out/
+dist/
+
+# Файли операційної системи (особливо актуально для macOS)
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+ehthumbs.db
+
+# Налаштування IDE та редакторів коду
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# Локальні змінні оточення (на майбутнє, якщо додаси .env)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
